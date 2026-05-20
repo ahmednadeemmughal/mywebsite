@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed's Personal Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: #38bdf8;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 40px;
+    }
+    .section {
+      padding: 50px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .card {
+      background: #020617;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 15px;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: #38bdf8;
+      color: black;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Ahmed Nadeem</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header><div class="hero">
+  <h1>Hello, I'm Ahmed 👋</h1>
+  <p>Welcome to my personal website</p>
+  <button onclick="showMessage()">Say Hi</button>
+</div><div class="section" id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am a student and I am learning web development. I love technology and want to build amazing websites.</p>
+  </div>
+</div><div class="section" id="skills">
+  <h2>My Skills</h2>
+  <div class="card">HTML (Beginner)</div>
+  <div class="card">CSS (Beginner)</div>
+  <div class="card">Learning JavaScript</div>
+</div><div class="section" id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    <p>Email: ahmednadeemmughal2009gmail.com</p>
+  </div>
+</div><footer>
+  <p>© 2026 Ahmed Nadeem | Personal Website</p>
+</footer><script>
+  function showMessage() {
+    alert("Thanks for visiting my website! 🚀");
+  }
+</script></body>
+</html>
